@@ -42,12 +42,14 @@
         <ul class="list-disc md:text-lg pl-10 pb-12">
             <li><b>Technology:</b> C#, .NET 10</li>
             <li><b>Architecture:</b> modular monolith</li>
+            <li><b>Type:</b> Web API</li>
+            <li><b>Contracts:</b> REST with UTF-8 JSON and Problem Details JSON</li>
             <li><b>Areas:</b> public, admin</li>
             <li><b>Tenancy:</b> single-tenant</li>
             <li><b>ORM:</b> Linq2DB ORM with repository pattern, cross-table joins allowed, Fluent migrations for
                 optional code-first DB management</li>
             <li><b>Containerization:</b> Docker, Docker Compose</li>
-            <li><b>Security:</b> Argon2ID hashing, AES-256-GCM encryption, JWT, refresh tokens</li>
+            <li><b>Security:</b> Argon2ID hashing, AES-256-GCM encryption, JWT with ML-DSA-65 signing, refresh tokens</li>
             <li><b>Development:</b> dynamic & interactive API documentation with Scalar, development profile container
             </li>
             <li><b>Deployment:</b> production profile HTTP container (reverse proxy with TLS required)</li>
@@ -96,7 +98,8 @@
                     <li>Encrypted messages</li>
                     <li>Encrypted resting data protection keys</li>
                     <li>Rotatable password-protected encryption keys (certificate-based)</li>
-                    <li>Secure algorithms (pre-quantum)</li>
+                    <li>Post-quantum signed JWTs</li>
+                    <li>Modern, secure algorithms</li>
                 </ul>
             </div>
 
