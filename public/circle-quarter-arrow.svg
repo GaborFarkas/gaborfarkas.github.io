@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="46.431099mm"
+   height="45.651581mm"
+   viewBox="0 0 46.431099 45.651581"
+   version="1.1"
+   id="svg1"
+   xml:space="preserve"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+     id="defs1"><marker
+       style="overflow:visible"
+       id="ConcaveTriangle"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       markerWidth="0.89999998"
+       markerHeight="0.89999998"
+       viewBox="0 0 1 1"
+       preserveAspectRatio="xMidYMid"
+       markerUnits="strokeWidth"><path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path7" /></marker></defs><g
+     id="layer1"
+     transform="translate(-64.075183,-37.571218)"><g
+       id="g3"><path
+         id="path3"
+         style="font-variation-settings:'wght' 900;fill:none;stroke:#0284c7;stroke-width:1.86388;stroke-linecap:square;stroke-linejoin:round;stroke-opacity:1;marker-end:url(#ConcaveTriangle)"
+         d="m 72.649261,73.572443 c 1.251348,-4.918242 3.446299,-9.50991 6.409281,-13.536408 2.962981,-4.026498 6.69399,-7.487827 11.017453,-10.14539" /><rect
+         style="font-variation-settings:'wght' 900;vector-effect:non-scaling-stroke;fill:none;stroke:none;stroke-width:0.159734;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;-inkscape-stroke:hairline"
+         id="rect3-2"
+         width="46.431103"
+         height="45.651577"
+         x="64.07518"
+         y="37.571217" /></g></g></svg>

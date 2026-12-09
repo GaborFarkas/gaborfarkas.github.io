@@ -26,7 +26,7 @@ const configJson = JSON.parse(fs.readFileSync(configPath, 'utf-8'));
         category: 'home'
     });
 });
-['platform-starter'].forEach(slug => {
+['platform-starter', 'cadify'].forEach(slug => {
     generateHtmlFile({
         slug: path.join('products', slug),
         category: 'home'

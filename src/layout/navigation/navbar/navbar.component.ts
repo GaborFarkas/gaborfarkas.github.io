@@ -48,7 +48,8 @@ export class NavbarComponent {
         {
             label: 'Products',
             items: [
-                { label: 'Platform starter', url: `/${PageUrlMapping.PLATFORMSTARTER}` }
+                { label: 'Platform starter', url: `/${PageUrlMapping.PLATFORMSTARTER}` },
+                { label: 'Cadify', url: `/${PageUrlMapping.CADIFY}` }
             ]
         },
         {

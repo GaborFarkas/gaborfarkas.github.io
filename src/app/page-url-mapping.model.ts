@@ -10,6 +10,7 @@ export enum PageUrlMapping {
     INSIGHTS = 'insights',
     CASESTUDIES = 'case-studies',
     PLATFORMSTARTER = 'products/platform-starter',
+    CADIFY = 'products/cadify',
     FEATUREMATRIX = 'web-mapping/feature-matrix',
     MAP = 'web-mapping/map',
     SANDBOX = 'web-mapping/sandbox'

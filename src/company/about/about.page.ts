@@ -34,7 +34,7 @@ export class AboutPage {
             items: [
                 {
                     question: ' will you be available?',
-                    answer: 'It depends. Long-term partnerships are taken extremely seriously. Estimation on the next avaiable vacancy can change on the fly based on the non-foreseeable future needs of my current partners. Counseling and small side projects can be scheduled more promptly, especially during the summer, when I don\'t have any teaching duties at the university.'
+                    answer: 'It depends. Long-term partnerships are taken extremely seriously. Estimation on the next avaiable vacancy can change on the fly based on the non-foreseeable future needs of my current partners. Counseling and small side projects can be scheduled more promptly, especially during the summer.'
                 },
                 {
                     question: ' will you expand?',
